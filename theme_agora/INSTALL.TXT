@@ -1,0 +1,12 @@
+# Agora Installation Instructions
+
+Requirements: Concrete CMS 9.3 or newer.
+
+1. Copy the theme_agora directory into your site's packages directory.
+2. Sign in to Concrete CMS as an administrator.
+3. Open Dashboard > Extend Concrete > Add Functionality.
+4. Locate Agora under Awaiting Installation and select Install.
+5. Open Dashboard > Pages & Themes > Themes and activate Agora.
+
+Agora installs the Wider Sidebar page template and includes custom templates
+for Auto-Nav, Express Form, Feature, Page List, and Testimonial blocks.

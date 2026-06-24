@@ -1,0 +1,49 @@
+ul.rslides_tabs {
+	text-align: center;
+}
+
+// Reserve one responsive frame for every slide. Differently sized source
+// images are cropped inside the frame instead of changing the page height.
+.ccm-image-slider .rslides {
+    aspect-ratio: 16 / 9;
+    background: @content-background-color;
+    overflow: hidden;
+}
+
+.ccm-image-slider .rslides > li,
+.ccm-image-slider .rslides > li:first-child {
+    height: 100%;
+    inset: 0;
+    position: absolute;
+    width: 100%;
+}
+
+.ccm-image-slider .rslides > li > img {
+    float: none;
+    height: 100%;
+    object-fit: cover;
+    width: 100%;
+}
+
+.ccm-image-slider .ccm-image-slider-text {
+    background: rgba(0, 0, 0, 0.62);
+    bottom: 0;
+    color: #fff;
+    left: 0;
+    max-height: 45%;
+    overflow: auto;
+    padding: 1rem;
+    position: absolute;
+    right: 0;
+    z-index: 19;
+}
+
+.ccm-image-slider .ccm-image-slider-title {
+    color: inherit;
+}
+
+@media only screen and (max-width: @mobile-menu-activation-size) {
+    .ccm-image-slider .rslides {
+        aspect-ratio: 4 / 3;
+    }
+}

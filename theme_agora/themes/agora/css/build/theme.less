@@ -1,0 +1,189 @@
+@media only screen and (max-width:@mobile-menu-activation-size) {
+    .sidebar {
+        display: none;
+    }
+
+    header {
+        text-align: center;
+    }
+}
+
+.full-height {
+    min-height: 100vh;
+}
+
+.sidebar {
+    background-color: @sidebar-background-color;
+}
+
+.border-bottom {
+    border-bottom: 1px solid @top-border-color;
+}
+
+.border-top {
+    border-top: 1px solid @bottom-border-color;
+}
+
+.border-right {
+    border-right: 1px solid @center-border-color;
+}
+
+.sidebar ul,
+nav ul {
+    margin: 0;
+    padding: 0;
+}
+
+.sidebar ul li,
+nav li {
+    list-style-type: none;
+}
+.ccm-block-next-previous-previous-link a,
+nav ul.slicknav-one a {
+    margin: 0 0 1px;
+    padding: 2px 8px 2px 12px;
+    color: @header-nav-link-color;
+    display: block;
+    text-decoration: none;
+    background-color: @header-nav-link-background-color;
+}
+
+nav ul.slicknav-one ul li {
+    text-align: right;
+}
+
+// Desktop page navigation: align links toward the content and let child
+// pages fly out over the main area without changing the page layout.
+@media only screen and (min-width: (@mobile-menu-activation-size + 1)) {
+    .sidebar {
+        z-index: 20;
+    }
+
+    .sidebar nav,
+    .sidebar nav ul.slicknav-one,
+    .sidebar nav ul.slicknav-one li {
+        overflow: visible;
+        position: relative;
+    }
+
+    .sidebar nav ul.slicknav-one > li,
+    .sidebar nav ul.slicknav-one a {
+        text-align: right;
+    }
+
+    .sidebar nav ul.slicknav-one li > ul {
+        background: @header-nav-link-background-color;
+        box-shadow: @box-shadow;
+        display: none;
+        left: 100%;
+        min-width: 220px;
+        padding: 0;
+        position: absolute;
+        top: 0;
+        z-index: 1000;
+    }
+
+    .sidebar nav ul.slicknav-one li:hover > ul,
+    .sidebar nav ul.slicknav-one li:focus-within > ul {
+        display: block;
+    }
+
+    .sidebar nav ul.slicknav-one li.nav-has-submenu > a::after {
+        content: "\203A";
+        display: inline-block;
+        margin-left: 0.5em;
+    }
+}
+
+nav ul.slicknav-one a.nav-selected,
+nav ul.slicknav-one a:hover {
+    color: @header-nav-link-hover-color;
+    background-color: @header-nav-link-background-hover-color;
+}
+
+ul#menu.slicknav-left ul {
+    padding-left: 10px;
+}
+
+header {
+    background-color: @header-background-color;
+}
+
+main {
+    background-color: @main-background-color;
+}
+
+footer {
+    font-size: 90%;
+    background-color: transparent;
+}
+
+body {
+    background-color: @footer-background-color;
+}
+
+.content {
+    background-color: @content-background-color;
+}
+// sitename size et al
+
+header .sitename a {
+    color: @sitename-type-color;
+    padding: 10px 0;
+    display: block;
+    text-decoration: none;
+    font-family: @sitename-type-font-family;
+    font-size: @sitename-type-font-size;
+    line-height: @sitename-type-font-leading-size;
+    color: @sitename-type-color;
+    font-weight: @sitename-type-font-weight;
+}
+
+header .sitename a:hover {
+    color: @header-sitename-hover-color;
+}
+.ccm-block-next-previous-previous-link a,
+.sidebar li a {
+    font-weight: 400;
+    text-decoration: none;
+    color: @header-nav-link-color;
+    font-size: inherit !important;
+}
+
+.sidebar a:hover {
+    color: @header-nav-link-hover-color;
+}
+
+.btn,
+.btn a,
+a.ccm-block-page-list-read-more {
+    border: 1px solid @button-border-color;
+    background-color: @button-background-color;
+    color: @button-text-color !important;
+    border-radius: @border-radius;
+}
+
+.btn:hover,
+.btn:hover a,
+a.ccm-block-page-list-read-more:hover {
+    border: 1px solid @button-border-hover-color !important;
+    background-color: @button-background-hover-color  !important ;
+    color: @button-text-hover-color !important;
+}
+// new element in v8
+
+footer #ccm-account-menu a {
+    color: #454646;
+}
+// 404 and 403 pages
+
+h1.error {
+    font-size: 5em;
+    text-align: center;
+    margin-top: 25px;
+}
+
+// v8 form has fieldset
+.form-actions{
+	margin: 25px 0;
+}

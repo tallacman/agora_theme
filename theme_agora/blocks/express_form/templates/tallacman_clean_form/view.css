@@ -1,0 +1,16 @@
+.ccm-block-express-form.tallacman-clean-form fieldset { 
+	margin: 0; 
+	border-style: none; 
+	padding: 0  !important ;
+}
+
+.ccm-block-express-form.tallacman-clean-form span.text-muted.small { 
+	font-style: italic; 
+	font-size: 80%; 
+	color: silver; 
+	padding-left: 15px;
+}
+
+.ccm-block-express-form.tallacman-clean-form div.form-group { 
+	margin-bottom: 12px;
+}

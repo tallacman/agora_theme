@@ -1,0 +1,21 @@
+hr{
+	margin: 45px 0;
+}
+fieldset{
+	border: none;
+	padding: 0;
+}
+
+ol.breadcrumb {
+	list-style-type: none;
+	padding: 0;
+}
+ol.breadcrumb  li{
+	 display: inline-block;
+	padding-right: 5px;
+	margin-right: 5px;
+	border-right: 1px solid silver;
+}
+ol.breadcrumb  li:last-child{
+	border: none;
+}
